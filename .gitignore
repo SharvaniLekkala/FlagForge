@@ -1,0 +1,179 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+
+.env
+.env.*
+!.env.example
+
+# Logs
+
+*.log
+
+# SQLite
+
+*.db
+*.sqlite3
+
+# VS Code
+
+.vscode/
+
+# JetBrains
+
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Node / React
+
+# =========================
+
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# npm/yarn logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+
+# TypeScript
+
+# =========================
+
+*.tsbuildinfo
+
+# =========================
+
+# Docker
+
+# =========================
+
+*.tar
+
+# Docker volumes and local data
+
+postgres_data/
+redis_data/
+
+# =========================
+
+# Redis
+
+# =========================
+
+dump.rdb
+
+# =========================
+
+# Celery
+
+# =========================
+
+celerybeat-schedule
+
+# =========================
+
+# Alembic
+
+# =========================
+
+backend/alembic/versions/**pycache**/
+
+# =========================
+
+# Uploaded files
+
+# =========================
+
+uploads/
+media/
+
+# =========================
+
+# Secrets / Keys
+
+# =========================
+
+*.pem
+*.key
+*.crt
+
+# =========================
+
+# Coverage
+
+# =========================
+
+.coverage.*
+coverage.xml
+
+# =========================
+
+# Jupyter
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# PyCharm
+
+# =========================
+
+.idea/
+
+# =========================
+
+# Cache
+
+# =========================
+
+.cache/
+tmp/
+temp/
+
+# =========================
+
+# Mac / Windows
+
+# =========================
+
+.DS_Store
+desktop.ini
+Thumbs.db
